@@ -25,8 +25,8 @@ The experiments identify the Conditional Lidstone model with global parameters a
 
 ## Authors
 
+- [**Uriel Gil Palma**](https://github.com/urielopp)
 - **Hugo Ortí Toledo**
-- **Uriel Gil Palma**
 
 ## Repository Structure
 
